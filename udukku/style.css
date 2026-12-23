@@ -1,0 +1,173 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e5e7eb; /* Latar luar abu-abu agar frame HP menonjol */
+    color: #1f2937;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+/* Frame Mobile App */
+.app-wrapper {
+    width: 100%;
+    max-width: 420px; /* Ukuran layar HP */
+    min-height: 100vh;
+    background-color: #f4f6f5;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    position: relative;
+    padding-bottom: 80px;
+}
+
+/* Header Hijau */
+.header-top {
+    background-color: #1b6b3a;
+    color: white;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffffff;
+    background: #fff;
+}
+
+.header-brand h1 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.header-brand p {
+    font-size: 0.72rem;
+    opacity: 0.9;
+}
+
+/* Container Isi */
+.container {
+    padding: 20px;
+}
+
+/* Card Putih */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 16px;
+}
+
+/* Form Input & Tombol */
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #1b6b3a;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: #1b6b3a;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #14532d;
+}
+
+.alert-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+}
+
+/* Bottom Navigation (Mobile) */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+.bottom-nav a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 0.75rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.bottom-nav a.active {
+    color: #1b6b3a;
+    font-weight: 700;
+}
+
+.link-kembali {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #166534;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.link-kembali:hover {
+    text-decoration: underline;
+}
